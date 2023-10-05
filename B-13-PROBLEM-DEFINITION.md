@@ -22,7 +22,12 @@ step1 prepare a list of design Objective
 |3|device should be hygienic|
 |4|device should be user friendly|
 |5|device should be easy available| 
+## Problem definition version 1.1
 
+## 1.4 Identify the constraints
+|SI.NO|CONSTRAINTS|
+|------|------|
+|1|device should be less weighted | 
 
 
 
