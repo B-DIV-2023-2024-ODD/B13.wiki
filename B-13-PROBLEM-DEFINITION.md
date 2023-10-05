@@ -21,8 +21,27 @@ A belagavi based college need automatic or semiautomatic white or black board cl
 |1|The machine should be semi automatic|
 |2|The machine should be on battery and current|
 |3|The machine is not portable |
-|4|
 
+Problem definition version 1.1:-
+
+Design a semiautomatic board cleaner machine,Which should  run on both current and battery , it should not be portable ?
+
+1.4 Identify Constraints
+
+|sl no.|Constraint|
+|------|----------|
+|1|The machine is with dimension 1x1 feet |
+|2|Machine will clean it in 30 seconds |
+|3|The machine should cost around 3000rs 
+|4|The machine should work for 8 hours 
+
+Problem definition version 1.2 
+Design a semi automatic board cleaner machine which should run on both battery and current it should not be portable the machine should be with dimensions 1x1feet the machine should clean it in 30 seconds ,the machine should run maximum 6 hours
+
+1.3 Establish function
+|sl.no|Function|
+|-----|--------|
+|
 
 
 
