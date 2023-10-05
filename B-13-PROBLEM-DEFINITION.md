@@ -13,21 +13,16 @@ A belagavi based college need automatic or semiautomatic white or black board cl
 |8|How much time the machine works | The machine will work for 8 hours|Obejctive|
 |9|Does the machine cleans only board of have some other features|The machine will only clean the Board|Function|
 |10|Does the machine cleans the board only with dry cleaner or wet cleaner |The machine can clean board with both dry and wet|Function|
-# Basic survey and requirement's
-step1 prepare a list of design Objective 
-|SI.NO|Objective |
-|------|-------|
-|1|device should be semiautomatic|
-|2|device should be portable|
-|3|device should be hygienic|
-|4|device should be user friendly|
-|5|device should be easy available| 
-## Problem definition version 1.1
 
-## 1.4 Identify the constraints
-|SI.NO|CONSTRAINTS|
-|------|------|
-|1|device should be less weighted | 
+1.2 Identification Client's Obejctive  
+
+|Sl no.| Objective|
+|------|----------|
+|1|The machine should be semi automatic|
+|2|The machine should be on battery and current|
+|3|The machine is not portable |
+|4|
+
 
 
 
