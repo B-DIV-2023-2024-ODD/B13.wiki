@@ -41,7 +41,15 @@ Design a semi automatic board cleaner machine which should run on both battery a
 1.3 Establish function
 |sl.no|Function|
 |-----|--------|
-|
+|1|the machine is used to only clean white board|
+|2|the machine should only clean the board|
+|3|the machine can clean both dry and wet cleaner|
+
+
+Problem definition version 1.3
+
+Design a semi automatic board cleaner machine which should run on both battery and current it should not be portable the machine should be with dimensions 1x1feet the machine should clean it in 30 seconds ,the machine should run maximum 6 hours, the machine is used in both black and white board, Does the machine only cleans the board or require any other feature, Does the machine cleans the board only wih dry cleaner or wet cleaner?
+
 
 
 
