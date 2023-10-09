@@ -17,11 +17,11 @@
 
 |SL.no|Function|Mean1|Mean2|Mean3|Mean4|
 |-----|-------|-----|-----|-----|-----|
-|   1 |       |     |     |     |     |
-|2    |       |     |     |     |     |
-|3    |       |     |     |     |     | 
-|4    |       |     |     |     |     |
-|5    |       |     |     |     |     |
+|   1 |From direction it is going to clean|     |     |     |     |
+|2    |Indication unit|     |     |     |     |
+|3    |Clean the board with |     |     | 
+|4    | Path of motion |     |     |     |     |
+|5    |Machine used for motion|     |     |     |     |
    
 2.6 Concept Genaration
 2.6.1 Concept 1
