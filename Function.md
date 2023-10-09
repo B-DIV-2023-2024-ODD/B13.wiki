@@ -27,7 +27,8 @@
    
 2.6 Concept Genaration
 2.6.1 Concept 1
-[black.pdf](https://github.com/B-DIV-2023-2024-ODD/B13/files/12849433/black.pdf)
+![unnamed](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/833b34f0-c33a-4230-9471-d4aaa3a87890)
+
 
 
 
