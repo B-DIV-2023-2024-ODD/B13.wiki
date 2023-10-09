@@ -21,7 +21,9 @@
 |2    |Indication unit|     |     |     |     |
 |3    |Clean the board with |     |     | 
 |4    | Path of motion |     |     |     |     |
-|5    |Machine used for motion|     |     |     |     |
+|5    |Machine used for motion| DC Motor ![dc motor](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/e150ef7f-5e0f-4adf-bbf1-0549da9008ff)|AC Motor ![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/302ef10c-3359-4b2a-bd75-0479eed0bbc6)|Brushless![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/46c5eaa1-0c08-4778-9266-ec000f8084df)|
+
+  |     |     |     |
    
 2.6 Concept Genaration
 2.6.1 Concept 1
