@@ -39,6 +39,7 @@
 
 
 2.6.2 Concept 2
+![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/981f0925-ab88-4429-a827-d8b21107970d)
 
 
 
@@ -51,7 +52,10 @@
 
 
 
-2.6.3 Concept 3
+
+2.6.3 Concept 
+![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/b8df7a71-bc51-48e0-9e12-bd874c92a453)
+
 
 
 
