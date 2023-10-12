@@ -16,6 +16,7 @@
 2.5 Establish means Morphological chart 
 
 |SL.no|Function|Mean1|Mean2|Mean3|Mean4|
+
 |-----|-------|-----|-----|-----|-----|
 |   1 |From direction it is going to clean||     |
 |2    |Indication unit| LED![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/29853cd6-53cb-46e8-8c40-2b9e9b14c36d)|Alarm ![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/c88fb032-38ed-420e-9b29-4ec90f1a079f)|LCD Screen![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/88cfdcb6-0eb1-4670-8151-6ac169c563fd)|Automatic ![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/24cabbc9-e334-4698-ab83-820421c3856c)|
@@ -27,6 +28,7 @@
    
 2.6 Concept Genaration
 2.6.1 Concept 1
+
 ![unnamed](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/833b34f0-c33a-4230-9471-d4aaa3a87890)
 
 
