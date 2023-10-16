@@ -19,6 +19,17 @@
 ## Selected Concept 
 
 
+## Pugh Chart for the 4 alternative Designs shown in figures
 
+|Design Objectives|Weights|Bluetooth Module|With SWitch|Conveyor Rod|Dust Collection |
+|-----------------|-------|----------------|-----------|------------|----------------|
+|Safety|8|++|++|++|+|
+|Ease Of Use|9|++|+|+|-|
+|Portability|8|++|-|-|-|
+|Maintenance|7|-|+|++|++|
+|Cost|2|--|++|+|+|
+|Score (+)|||50|36|39|24|
+|Score (-)|||-11|-8|-8|-17|
+|Total|||39|28|31|7|
 
 
