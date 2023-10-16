@@ -1,7 +1,11 @@
 # Flow Chart
-![Screenshot (3)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/76a0074c-52ad-480a-8ed1-2d5da0854662)
 
-![Screenshot (6)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/8522cc64-1414-40ca-98c7-cfcd022a3a73)
+![BlackWhite Board Cleaner (1)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/54e041a6-b500-4045-8faa-5ed7c37fb02c)
+
+## Function Clustering 
+
+![New Microsoft Word Document (2)  -  Compatibility Mode - Word 17-10-2023 00_14_29](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/269f0a0f-df0f-4914-abdb-ba9bb66eb0ea)
+
 
 # Concept Generation
 ## Concept 1
