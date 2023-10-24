@@ -16,11 +16,12 @@
 
 
 
-2.4 Sub system Identified
-  1.SENSING UNIT
-  2.INDICATION UNIT
-  3.CLEANING UNIT
-
+#2.4 Sub system Identified
+  1.Sense the board 
+  2.Clean the board 
+  3.Indication of cleaning 
+  4.giving signal through bluetooth module
+  5.cleaning through rollers
 # Concept Generation
 ## Concept 1
 
