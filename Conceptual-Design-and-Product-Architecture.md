@@ -1,11 +1,25 @@
-# Flow Chart
+# 2.1 Establishing function
+|sl.no|Function|
+|-----|--------|
+|1|The machine is used to only clean white board|
+|2|The machine should only clean the board|
+|3|The machine can clean both dry and wet cleaner|
+
+
+## 2.2 Function tree
 
 ![BlackWhite Board Cleaner (1)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/54e041a6-b500-4045-8faa-5ed7c37fb02c)
 
-## Function Clustering 
+### 2.3 Function Clustering 
 
 ![New Microsoft Word Document (2)  -  Compatibility Mode - Word 17-10-2023 00_14_29](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/269f0a0f-df0f-4914-abdb-ba9bb66eb0ea)
 
+
+
+2.4 Sub system Identified
+  1.SENSING UNIT
+  2.INDICATION UNIT
+  3.CLEANING UNIT
 
 # Concept Generation
 ## Concept 1
