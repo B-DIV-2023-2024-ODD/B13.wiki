@@ -1,3 +1,5 @@
+
+***
 # 2.1 Establishing function
 |sl.no|Function|
 |-----|--------|
@@ -41,3 +43,4 @@
 
 
 
+![16981662916531481004039817598738](https://github.com/B-DIV-2023-2024-ODD/B13/assets/147509386/a920b9be-93d9-4754-a09b-a61efe389266)
