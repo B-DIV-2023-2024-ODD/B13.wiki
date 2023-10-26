@@ -12,22 +12,6 @@
 
   |     |     |     |
    
-2.6 Concept Genaration
-2.6.1 Concept 1
-
-![unnamed](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/833b34f0-c33a-4230-9471-d4aaa3a87890)
-
-
-
-
-
-
-
-
-
-
-2.6.2 Concept 2
-![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/981f0925-ab88-4429-a827-d8b21107970d)
 
 
 
@@ -41,8 +25,6 @@
 
 
 
-2.6.3 Concept 
-![image](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/b8df7a71-bc51-48e0-9e12-bd874c92a453)
 
 
 
@@ -55,8 +37,6 @@
 
 
 
-2.6.4 Concept 4
-![16981670917156905286547854731609](https://github.com/B-DIV-2023-2024-ODD/B13/assets/147509386/4d155bf0-bfb1-40a8-8696-1e918bc12bb6)
 
 
 
@@ -69,6 +49,15 @@
 
 
 
-..
+
+
+
+
+
+
+
+
+
+
 
   
