@@ -7,10 +7,13 @@
 |2|The machine should only clean the board|
 |3|The machine can clean both dry and wet cleaner|
 
+Problem defination 1.3
+
+Design a semi automatic board cleaner machine which should run on both battery and current it should not be portable the machine should be with dimensions 1x1feet the machine should clean it in 30 seconds ,the machine should run maximum 6 hours, the machine is used in both black and white board, Does the machine only cleans the board or require any other feature, Does the machine cleans the board only wih dry cleaner or wet cleaner?
 
 ## 2.2 Function tree
 
-![BlackWhite Board Cleaner (1)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/54e041a6-b500-4045-8faa-5ed7c37fb02c)
+![Black White Board Cleaner (1)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/54e041a6-b500-4045-8faa-5ed7c37fb02c)
 
 ### 2.3 Function Clustering 
 
