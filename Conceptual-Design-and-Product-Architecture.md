@@ -13,7 +13,9 @@ Design a semi automatic board cleaner machine which should run on both battery a
 
 ## 2.2 Function tree
 
-![Black White Board Cleaner (1)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/145672271/54e041a6-b500-4045-8faa-5ed7c37fb02c)
+![Black White Board Cleaner (1)
+![IMG-20231028-WA0002](https://github.com/B-DIV-2023-2024-ODD/B13/assets/147509386/be121a01-3d2e-4494-9ade-10ca9f92b010)
+
 
 ### 2.3 Function Clustering 
 
