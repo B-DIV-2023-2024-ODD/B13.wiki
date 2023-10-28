@@ -22,6 +22,7 @@ Design a semi automatic board cleaner machine which should run on both battery a
 
 
 #2.4 Sub system Identified
+
   1.Sense the board 
   2.Clean the board 
   3.Indication of cleaning 
