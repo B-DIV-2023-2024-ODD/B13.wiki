@@ -34,6 +34,10 @@ Design a semi automatic board cleaner machine which should run on both battery a
   4.giving signal through bluetooth module
 
   5.cleaning through rollers
+2.5Establishing Means-Morphological Chart
+![IMG-20231028-WA0024](https://github.com/B-DIV-2023-2024-ODD/B13/assets/147509386/8455e882-a7e3-47b3-8c49-f059726761d7)
+
+
 # Concept Generation
 ## Concept 1
 
