@@ -60,3 +60,11 @@ Design a semi automatic board cleaner machine which should run on both battery a
 
 
 ![16981662916531481004039817598738](https://github.com/B-DIV-2023-2024-ODD/B13/assets/147509386/a920b9be-93d9-4754-a09b-a61efe389266)
+
+
+
+
+
+## circuit  diagram
+![Screenshot (18)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/4abc4f07-f90a-4fe9-940f-deda31d18852)
+
