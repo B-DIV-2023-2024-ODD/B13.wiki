@@ -4,4 +4,5 @@
 
 # Task 2;Pugh Chart for the 4 alternative 
 Designs shown in figures
-![IMG_20231025_230550](https://github.com/B-DIV-2023-2024-ODD/B13/assets/147509386/4b6c44c0-4973-4fa2-ac24-250d89841a3e)
+![WhatsApp Image 2023-12-05 at 09 32 51_1381617a](https://github.com/B-DIV-2023-2024-ODD/B13/assets/146052653/7b761ad5-775d-4e27-81ad-486f536a382a)
+
