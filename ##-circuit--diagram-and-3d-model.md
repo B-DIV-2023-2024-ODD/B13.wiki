@@ -9,8 +9,6 @@
 ### back
 ![back](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/6e8349da-2198-485a-9377-e619bd454554)
 
-### side view
-![Uploading Screenshot (31).png…]()
 
 ### top
 ![top](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/484a4caf-286f-4332-b40b-b7465c196de3)
