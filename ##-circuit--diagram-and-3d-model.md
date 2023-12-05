@@ -3,13 +3,14 @@
 
 ## 3d model
 ### front
-![front](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/7f313ebe-347a-41a7-829a-44f8d3d70cda)
+![fornt](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/4c2e105d-0493-47b6-9776-ccb2aa1db521)
+
 
 ### back
 ![back](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/6e8349da-2198-485a-9377-e619bd454554)
 
 ### side view
-![side](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/fc83fc30-1115-451a-a2e1-2075676c0568)
+![Uploading Screenshot (31).png…]()
 
 ### top
 ![top](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/484a4caf-286f-4332-b40b-b7465c196de3)
