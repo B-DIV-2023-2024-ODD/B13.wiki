@@ -102,23 +102,30 @@ F=0.81685N
 Torque
 T=F*r
 
-T=37.475.510^-2
+T=0.18168*3
 
-T=2.06Nm
+T=2.45Nm
 
-Considering Safety factor = 2.06*1.5=3.09kg/cm
+Considering Safety factor = 2.45*1.5=3.75kg/cm
 
 Corresponding each motor rpm = 60rpm
 
 Power
 Arduino voltage=5v
 
-Current=Dc motor * 5
+Current=Dc motor * 2
 
-Current = 200mA*5
+Current = 200mA*2
 
-Current=1000mA
+Current=400mA
 
 Power=V*I
 
-Power=5* 1000*10^-3
+Power=5*400*10^-3
+
+power=2W
+
+
+
+
+.
