@@ -12,7 +12,9 @@ Mass of the Pully=0.40 gm
 
 Calculation of foam sheet
 l=15cm
+
 b=15
+
 h=1cm
 
 Volume
@@ -28,10 +30,15 @@ Mass
 m=Density*volume
 
 m=0.015*225
+
 m=3.375g
+
 Mass of a duster
+
 l=10
+
 b=10
+
 h=1
 
 v=100cm^2
@@ -44,21 +51,37 @@ m=0.70*100g
 
 m=70
 Mass of aluminium rod
+
 h=60cm
+
 r=0.5
+
 volume=h*3.142*0.5*0.5
+
 v=50.13
+
+
 v*4=50*4
+
 v=200g
 
 m=388g
 Mass of a plastic supporter
+
 l=20
+
+
 b=20
+
+
 h=1
+
 v=lbh
+
 v=400
+
 m=v*0.970
+
 m=388
 
 Total mass
@@ -71,14 +94,10 @@ T=961.4kg
 Force calculation
 F=umg
 
-F=0.40.9759.8
+F=0.85*0.961.4
 
-F=3.822kgm/s^2
+F=0.81685N
 
-Force in newton
-F=3.822*9.806
-
-F=37.47N
 
 Torque
 T=F*r
