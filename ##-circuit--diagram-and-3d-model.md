@@ -1,5 +1,6 @@
 # circuit  diagram
-![Screenshot (18)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/36e3da16-6701-48af-b9d6-db89f56a515f)
+![Screenshot (36)](https://github.com/B-DIV-2023-2024-ODD/B13/assets/64431579/de9563d4-7380-4cc5-8a2c-13969e181025)
+
 
 ## 3d model
 ### front
